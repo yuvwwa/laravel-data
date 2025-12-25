@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>@yield('title')</title>
+</head>
+<body>
+
+@include('partials.header')
+
+<main>
+    @yield('content')
+</main>
+
+@include('partials.footer')
+
+</body>
+</html>
